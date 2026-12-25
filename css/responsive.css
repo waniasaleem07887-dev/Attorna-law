@@ -1,0 +1,569 @@
+@media (max-width: 1240px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .offcanvas-header img {
+        width: 80px;
+    }
+
+    #teamCarousel .row {
+        --bs-gutter-y: 1.5rem;
+    }
+
+    .slide-sec h2 {
+        font-size: 56px;
+    }
+
+    .slide-sec p {
+        font-size: 20px;
+    }
+
+    .new h2 {
+        font-size: 42px;
+    }
+
+    .sec4 h2 {
+        font-size: 42px !important;
+    }
+
+    .tour1 {
+        width: 70%;
+    }
+
+    .blog h5 {
+        line-height: 30px;
+    }
+
+    .footer p,
+    .footer li {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .container-fluid {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .container {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .row.g-5 {
+        --bs-gutter-x: 1.5rem;
+    }
+
+
+    .slide-sec h2 {
+        font-size: 48px;
+    }
+
+    .slide-sec p {
+        font-size: 18px;
+    }
+
+    .new h2,
+    .sec4 h2 {
+        font-size: 36px !important;
+    }
+
+    .contact-info h2 {
+        font-size: 40px;
+    }
+
+    .tour-sec {
+        min-height: 480px;
+    }
+
+    .tour1 h2 {
+        font-size: 40px;
+    }
+
+    .practice-img {
+        height: 200px;
+    }
+
+    .slide-sec h2 {
+        font-size: 60px;
+        margin-top: 30px;
+    }
+
+    .slide-sec p {
+        font-size: 22px;
+    }
+
+    .sec2 h4 {
+        font-size: 15px;
+    }
+
+    sec2 img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .contact-info p,
+    .contact-info ul li {
+        font-size: 22px;
+    }
+
+    .footer p,
+    .footer li {
+        font-size: 20px;
+
+    }
+
+    .footer h5 {
+        font-size: 30px;
+    }
+
+    .input-group {
+        width: 45%;
+    }
+
+    .filters button {
+        font-size: 14px;
+        margin: 0 !important;
+    }
+
+    .case-p {
+        font-size: 18px;
+    }
+
+    .case-img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .card-body h6 {
+        font-size: 15px;
+    }
+
+    .card-body p {
+        font-size: 18px;
+    }
+
+    .card-body h5 {
+        font-size: 18px;
+    }
+
+
+}
+
+@media (max-width: 425px) {
+
+    .container-fluid {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+
+
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .top2 {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px !important;
+    }
+
+    .top2 li {
+        font-size: 16px;
+    }
+
+    .slide-sec h2 {
+        font-size: 38px;
+    }
+
+    .slide-sec p {
+        font-size: 17px;
+    }
+
+    .new h2,
+    .sec4 h2,
+    .contact-info h2 {
+        font-size: 45px !important;
+    }
+
+    .new p,
+    .sec4-p {
+        letter-spacing: 3px !important;
+        font-size: 14px !important;
+    }
+
+    .team {
+        font-size: 18px;
+        width: 100%;
+    }
+
+    .new4 {
+        flex-direction: column;
+        justify-content: start !important;
+        gap: 30px;
+    }
+
+    .new {
+        width: 100%;
+    }
+
+    .contact-info p,
+    .contact-info ul li {
+        font-size: 20px;
+    }
+
+    .sec2 p {
+        font-size: 17px;
+        line-height: 30px;
+        text-align: left;
+    }
+
+    .imggg {
+        margin-top: 50px;
+    }
+
+    .stat-number {
+        font-size: 38px;
+    }
+
+    .stat-label {
+        font-size: 16px;
+    }
+
+    .sec4 p {
+        font-size: 17px;
+        text-align: left;
+    }
+
+    .slide h6 {
+        font-size: 17px;
+    }
+
+    .slide p {
+        font-size: 17px;
+    }
+
+    .case h6 {
+        font-size: 18px;
+    }
+
+    .tour-sec {
+        min-height: 420px;
+    }
+
+    .tour1 {
+        width: 100%;
+    }
+
+    .tour1 a i {
+        font-size: 56px;
+    }
+
+    .tour1 h2 {
+        font-size: 34px;
+    }
+
+    .tour1 p {
+        font-size: 17px;
+        line-height: 28px;
+    }
+
+    .attorna img {
+        margin-bottom: -40px;
+    }
+
+    .text-last {
+        flex-direction: column;
+    }
+
+    .text-last h6 {
+        font-size: 18px;
+    }
+
+    .text-last span {
+        font-size: 16px;
+    }
+
+    .text-last p {
+        font-size: 17px;
+        text-align: left;
+    }
+
+    .last-text {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+
+    .contact-info ul li {
+        margin-bottom: 17px;
+    }
+
+    .form1 .form-control,
+    .form1 .form-select,
+    .form1 .form-control::placeholder {
+        font-size: 18px;
+    }
+
+    .blog h5 {
+        font-size: 20px;
+    }
+
+    .blog div {
+        min-height: auto;
+    }
+
+    #heroCarousel .carousel-control-prev,
+    #heroCarousel .carousel-control-next {
+        display: none;
+    }
+
+
+    .col-6 {
+        width: 100%;
+        padding: 15px 30px;
+    }
+
+    .attorna img {
+        margin-bottom: -73px;
+        width: 90%;
+        height: 100px;
+    }
+
+    .input-group {
+        width: 70%;
+    }
+
+    .practice p {
+        text-align: justify;
+    }
+
+    .filters button {
+        font-size: 15px;
+        margin: 10px 0px !important;
+        width: 49%;
+        text-align: start;
+    }
+
+    .case-p {
+        font-size: 20px;
+    }
+
+    .case-img {
+        height: 180px;
+    }
+
+    .portfolio-col h2 {
+        font-size: 50px;
+    }
+
+}
+
+@media (max-width: 375px) {
+
+    .container .container {
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+    }
+
+    .slide-sec h2 {
+        font-size: 34px;
+    }
+
+    .new h2,
+    .sec4 h2,
+    .contact-info h2 {
+        font-size: 32px !important;
+    }
+
+    .tour1 a i {
+        font-size: 48px;
+    }
+
+    .tour1 h2 {
+        font-size: 30px;
+    }
+
+    .stat-number {
+        font-size: 34px;
+    }
+
+    .top2 {
+        align-items: start;
+    }
+
+    .slide-sec a,
+    .slide-sec a i {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .sign {
+        width: 65% !important;
+        margin-top: 30px;
+    }
+
+    .sign img {
+        width: 100%;
+    }
+
+    .slide-sec {
+        padding-left: 20px !important;
+    }
+
+    .slide p {
+        font-size: 12px;
+        margin-top: 10px !important;
+    }
+
+    .slide p:nth-child(2) {
+        font-size: 15px !important;
+    }
+
+    .sec2 {
+        width: 100% !important;
+    }
+
+    .tour1 p {
+        font-size: 15px;
+    }
+
+    .contact-info p,
+    .contact-info ul li {
+        font-size: 17px;
+    }
+
+    .footer p,
+    .footer li {
+        font-size: 16px;
+    }
+
+    .footer h5 {
+        font-size: 25px;
+    }
+
+    .input-group {
+        width: 100%;
+    }
+
+    .about-us h2 {
+        font-size: 50px;
+    }
+
+}
+
+@media (max-width: 320px) {
+
+    .slide-sec h2 {
+        font-size: 30px;
+    }
+
+    .slide-sec a,
+    .sec4 a {
+        padding: 12px 18px;
+        font-size: 15px;
+    }
+
+    .new h2,
+    .sec4 h2,
+    .contact-info h2 {
+        font-size: 28px !important;
+    }
+
+    .tour1 h2 {
+        font-size: 26px;
+    }
+
+    .stat-number {
+        font-size: 30px;
+    }
+
+    .practice-img {
+        height: 180px;
+    }
+
+    .new-port {
+        padding: 15px;
+    }
+
+    .portfolio-col h2 {
+        font-size: 38px;
+    }
+
+    .portfolio-col {
+        padding: 55px 0px 25px 0px !important;
+    }
+
+    .blog-col {
+        padding: 0px !important;
+    }
+
+    .card-body {
+        padding: 20px 15px !important;
+    }
+
+    .card-body h5 {
+        font-size: 17px;
+    }
+
+    .card-body h6 {
+        font-size: 13px;
+    }
+}
+
+@media (min-width: 1241px) {
+
+    .navbar-expand-custom {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+    }
+
+    .navbar-expand-custom .navbar-nav {
+        flex-direction: row;
+    }
+
+    .navbar-expand-custom .navbar-nav .nav-link {
+        padding-right: var(--bs-navbar-nav-link-padding-x);
+        padding-left: var(--bs-navbar-nav-link-padding-x);
+    }
+
+    .navbar-expand-custom .navbar-toggler {
+        display: none;
+    }
+
+    .navbar-expand-custom .offcanvas {
+        position: static;
+        z-index: auto;
+        flex-grow: 1;
+        width: auto !important;
+        height: auto !important;
+        visibility: visible !important;
+        background-color: transparent !important;
+        border: 0 !important;
+        transform: none !important;
+        box-shadow: none;
+        transition: none;
+    }
+
+    .navbar-expand-custom .offcanvas .offcanvas-header {
+        display: none;
+    }
+
+    .navbar-expand-custom .offcanvas .offcanvas-body {
+        display: flex;
+        flex-grow: 0;
+        padding: 0;
+        overflow-y: visible;
+    }
+}
